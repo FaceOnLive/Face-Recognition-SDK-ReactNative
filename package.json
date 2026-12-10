@@ -62,14 +62,14 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/FaceOnLive/FaceRecognition-React-Native.git"
+    "url": "git+https://github.com/FaceOnLive/Face-Recognition-SDK-ReactNative.git"
   },
   "author": "FaceOnLive <info@faceonlive.com> (https://faceonlive.com)",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/FaceOnLive/FaceRecognition-React-Native/issues"
+    "url": "https://github.com/FaceOnLive/Face-Recognition-SDK-ReactNative/issues"
   },
-  "homepage": "https://github.com/FaceOnLive/FaceRecognition-React-Native#readme",
+  "homepage": "https://github.com/FaceOnLive/Face-Recognition-SDK-ReactNative#readme",
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
   },

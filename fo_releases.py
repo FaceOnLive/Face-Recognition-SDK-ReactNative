@@ -16,33 +16,33 @@ import urllib.request
 import zipfile
 from pathlib import Path
 
-REC_ANDROID_REPO = "FaceRecognition-LivenessDetection-Android"
-REC_IOS_REPO = "FaceRecognition-LivenessDetection-iOS"
-LIV_ANDROID_REPO = "FaceLivenessDetection-Android"
-LIV_IOS_REPO = "FaceLivenessDetection-iOS"
+REC_ANDROID_REPO = "Face-Recognition-SDK-Android"
+REC_IOS_REPO = "Face-Recognition-SDK-iOS"
+LIV_ANDROID_REPO = "Face-Liveness-Detection-SDK-Android"
+LIV_IOS_REPO = "Face-Liveness-Detection-SDK-iOS"
 
 AAR_NAME = "facerecognitionsdk.aar"
 AAR_URL = (
     f"https://github.com/FaceOnLive/{REC_ANDROID_REPO}"
-    f"/releases/download/latest/{AAR_NAME}"
+    f"/releases/download/sdk-full/{AAR_NAME}"
 )
-AAR_PAGE = f"https://github.com/FaceOnLive/{REC_ANDROID_REPO}/releases/tag/latest"
+AAR_PAGE = f"https://github.com/FaceOnLive/{REC_ANDROID_REPO}/releases/tag/sdk-full"
 
 RUNTIME_ZIP_URL = (
     f"https://github.com/FaceOnLive/{REC_IOS_REPO}"
-    f"/releases/download/latest/runtime.zip"
+    f"/releases/download/sdk-full/runtime.zip"
 )
-RUNTIME_PAGE = f"https://github.com/FaceOnLive/{REC_IOS_REPO}/releases/tag/latest"
+RUNTIME_PAGE = f"https://github.com/FaceOnLive/{REC_IOS_REPO}/releases/tag/sdk-full"
 
 BRIDGE_ZIP_URL = (
     f"https://github.com/FaceOnLive/{LIV_IOS_REPO}"
-    f"/releases/download/latest/bridge.zip"
+    f"/releases/download/sdk-full/bridge.zip"
 )
-BRIDGE_PAGE = f"https://github.com/FaceOnLive/{LIV_IOS_REPO}/releases/tag/latest"
+BRIDGE_PAGE = f"https://github.com/FaceOnLive/{LIV_IOS_REPO}/releases/tag/sdk-full"
 
 LIVENESS_LIBS_URL = (
     f"https://github.com/FaceOnLive/{LIV_ANDROID_REPO}"
-    f"/releases/download/latest/liveness-libs.zip"
+    f"/releases/download/sdk-full/liveness-libs.zip"
 )
 LIVENESS_LIBS_PAGE = (
     f"https://github.com/FaceOnLive/{LIV_ANDROID_REPO}/releases/latest"
